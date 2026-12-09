@@ -1,37 +1,44 @@
-# DSA Java Solutions: Stack, Queue and HashMap
+# Queue – DSA Solutions
 
-All 10 sample problems from the supplied PDF are solved in separate folders.
+## 📌 Description
+This folder contains Java solutions for important Data Structures and Algorithms problems based on Queue. It covers queue implementation, circular tour problems, and sliding window techniques.
 
-## Folder structure
+## 📚 Problems Covered
 
-- `Stack/`
-  - `SortStackUsingRecursion.java`
-  - `StockSpanProblem.java`
-- `Queue/`
-  - `QueueUsingStacks.java`
-  - `SlidingWindowMaximum.java`
-  - `CircularTourProblem.java`
-- `HashMap/`
-  - `ZeroSumSubarrays.java`
-  - `PairWithGivenSum.java`
-  - `LongestConsecutiveSequence.java`
-  - `CustomHashMap.java`
-  - `TwoSumProblem.java`
+### 1. Circular Tour Problem
+- Find the starting petrol pump for completing a circular tour.
+- Uses petrol and distance arrays.
+- Finds the valid starting point using the Greedy approach.
+- Returns -1 if the tour is not possible.
 
-## Run a program
+### 2. Queue Using Stacks
+- Implement a Queue using two Stacks.
+- Enqueue operation to insert elements.
+- Dequeue operation to remove elements.
+- Check whether the Queue is empty.
+- Follows FIFO (First In, First Out) principle.
 
-Open a terminal in the folder containing the Java file, then run:
+### 3. Sliding Window Maximum
+- Find the maximum element in every sliding window of size K.
+- Uses Deque (Double Ended Queue).
+- Removes unnecessary elements efficiently.
+- Returns the maximum values for all windows.
 
-```bash
-javac SortStackUsingRecursion.java
-java SortStackUsingRecursion
-```
+## 🛠️ Technology Used
+- Programming Language: Java
+- IDE: IntelliJ IDEA
+- Data Structures: Queue, Stack, Deque
+- Java Collections Framework
 
-Use the matching file/class name for any other program. Every program has its own `main()` method. Java standard library only; no external dependencies.
+## ⏱️ Time Complexity
 
-## Notes
+| Problem | Time Complexity |
+|---|---|
+| Circular Tour Problem | O(n) |
+| Queue Using Stacks | O(1) amortized per operation |
+| Sliding Window Maximum | O(n) |
 
-- Each question is in its own `.java` file.
-- `CircularTourProblem` and `TwoSumProblem` return zero-based indices.
-- `ZeroSumSubarrays` prints all matching start/end index ranges.
-- `CustomHashMap` demonstrates collision handling with separate chaining.
+## 🎯 Objective
+To understand Queue operations, FIFO principles, Stack-based Queue implementation, Circular Tour problems, and Deque applications through Java programming.
+
+## 👨
