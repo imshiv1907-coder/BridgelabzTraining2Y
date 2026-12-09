@@ -1,37 +1,45 @@
-# DSA Java Solutions: Stack, Queue and HashMap
+# Stack – Java Data Structure
 
-All 10 sample problems from the supplied PDF are solved in separate folders.
+## 📌 Description
+This folder contains Java programs based on the Stack data structure. Stack is a linear data structure that follows the **LIFO (Last In, First Out)** principle.
 
-## Folder structure
+## 📚 Topics Covered
+- Stack Implementation using Array
+- Push Operation
+- Pop Operation
+- Peek Operation
+- Display Stack Elements
+- Check Whether Stack is Empty
+- Check Whether Stack is Full
 
-- `Stack/`
-  - `SortStackUsingRecursion.java`
-  - `StockSpanProblem.java`
-- `Queue/`
-  - `QueueUsingStacks.java`
-  - `SlidingWindowMaximum.java`
-  - `CircularTourProblem.java`
-- `HashMap/`
-  - `ZeroSumSubarrays.java`
-  - `PairWithGivenSum.java`
-  - `LongestConsecutiveSequence.java`
-  - `CustomHashMap.java`
-  - `TwoSumProblem.java`
+## 🛠️ Technology Used
+- Language: Java
+- IDE: IntelliJ IDEA
+- Data Structure: Stack
 
-## Run a program
+## ⚙️ Stack Operations
 
-Open a terminal in the folder containing the Java file, then run:
+| Operation | Description |
+|---|---|
+| Push | Inserts an element |
+| Pop | Removes the top element |
+| Peek | Returns the top element |
+| isEmpty | Checks if stack is empty |
+| isFull | Checks if stack is full |
 
-```bash
-javac SortStackUsingRecursion.java
-java SortStackUsingRecursion
-```
+## ⏱️ Time Complexity
 
-Use the matching file/class name for any other program. Every program has its own `main()` method. Java standard library only; no external dependencies.
+| Operation | Complexity |
+|---|---|
+| Push | O(1) |
+| Pop | O(1) |
+| Peek | O(1) |
+| isEmpty | O(1) |
 
-## Notes
+## 👨‍💻 Author
+**Shiv Narayan Mishra**
 
-- Each question is in its own `.java` file.
-- `CircularTourProblem` and `TwoSumProblem` return zero-based indices.
-- `ZeroSumSubarrays` prints all matching start/end index ranges.
-- `CustomHashMap` demonstrates collision handling with separate chaining.
+B.Tech – AI & Data Science
+
+## 📖 Conclusion
+This practical helps understand the Stack data structure and its basic operations using Java.
