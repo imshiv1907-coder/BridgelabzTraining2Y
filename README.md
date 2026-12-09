@@ -1,39 +1,62 @@
-📌 Assignment Overview
+# Stack and HashMap – Java Data Structures
 
-  * This repository contains solutions for the assignments provided during the BridgeLabz training program.
-  * The purpose of these assignments is to strengthen programming concepts, problem-solving skills, and coding practices through regular hands-on exercises.
+## 📌 Description
+This repository contains Java programs based on two important data structures: Stack and HashMap. It covers their basic operations and practical implementations.
 
+## 📚 Topics Covered
 
----
-🎯 Objectives
+### 1. Stack
+- Stack Implementation using Array
+- Push Operation
+- Pop Operation
+- Peek Operation
+- Display Stack Elements
+- Check Whether Stack is Empty
+- Check Whether Stack is Full
 
-* Practice programming fundamentals
-* Improve logical and analytical thinking
-* Learn industry-standard coding practices
-* Gain hands-on experience with problem solving
-* Prepare for real-world development tasks
-  
+### 2. HashMap
+- HashMap Implementation in Java
+- Inserting Key-Value Pairs (`put()`)
+- Accessing Values (`get()`)
+- Removing Elements (`remove()`)
+- Checking Keys (`containsKey()`)
+- Checking Values (`containsValue()`)
+- Iterating Through HashMap
+- Getting Keys and Values
+- Checking HashMap Size
 
----
-🛠 Technologies Used
+## 🛠️ Technology Used
+- Programming Language: Java
+- IDE: IntelliJ IDEA
+- Data Structures: Stack and HashMap
 
-Depending on the assignment, the following technologies may be used:
+## ⚙️ Time Complexity
 
-* Programming Language: Java 
-* Version Control: Git & GitHub
-* IDE: IntelliJ IDEA
-  
----
-📖 Assignment Topics
+### Stack
 
-The assignments may cover the following topics:
+| Operation | Complexity |
+|---|---|
+| Push | O(1) |
+| Pop | O(1) |
+| Peek | O(1) |
 
-* Basic Programming Concepts
-* Control Statements
-* Functions and Methods
-* Arrays and Strings
-* Object-Oriented Programming
-* Data Structures
-* Problem Solving
+### HashMap
 
-  ---
+| Operation | Average Complexity |
+|---|---|
+| put() | O(1) |
+| get() | O(1) |
+| remove() | O(1) |
+| containsKey() | O(1) |
+| containsValue() | O(n) |
+
+## 👨‍💻 Author
+**Shiv Narayan Mishra**
+
+B.Tech – Artificial Intelligence and Data Science
+
+## 🎯 Objective
+To understand and implement Stack and HashMap data structures in Java through practical programming exercises.
+
+## 📖 Conclusion
+This practical demonstrates the working, operations, and implementation of Stack and HashMap in Java.
